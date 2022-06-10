@@ -3,4 +3,4 @@ Peaqev can read your local Nordpool-integration should you require charging base
 
 Below is an example of how the algorithm will determine two different days of prices. The green hours are normal hours (100% of peak accepted), the empty ones are non-hours (turned off) and the yellow-red hours are more and more cautionary because of prices increasing above the tolerance.
 
-![Price aware](https://github.com/elden1337/assets/price_aware.png)
+![Price aware](https://github.com/elden1337/blob/main/assets/price_aware.png)
