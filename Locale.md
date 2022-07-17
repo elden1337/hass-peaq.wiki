@@ -7,12 +7,16 @@
 ##### Norway
 
 - `Agder Energi` - Average of three peaks from different days (hourly).
+- `BKK` - Average of three peaks from different days (hourly).
+- `Elvia` - Average of three peaks from different days (hourly).
 - `Glitre Energi` - Single max peak.
+- `Lede` - Average of three peaks from different days (hourly).
 - `LNett` - Average of three peaks (hourly).
 - `Tensio` - Average of three peaks from different days (hourly).
 
 ##### Sweden
 
+- `Falbygdens Energi` - Single max peak
 - `Gothenburg` - Average of three peaks from different days (hourly).
 - `Karlstad` - Single max peak
 - `Kristinehamn` - for Nov-Mar, max peak during Mon-Fri 07-17. Other months, single max peak
@@ -24,8 +28,6 @@
 - `Sala (SHE ab-customer)` - Average of three peaks, that do occur Mon-Fri, between 07-19. Other hours are non-observed.
 - `Skövde` - Single max peak. Observed Nov-Mar, Mon-Fri between 06-22. Other hours are non-observed. 
 - `Sollentuna` - Average of three hours, workdays between 7-19.
-
-
 - `Other, just want to test` - Single monthly peak hour is what is being avoided by the algorithm
 
 *If you miss your city/company/country, please add a feature-request*
