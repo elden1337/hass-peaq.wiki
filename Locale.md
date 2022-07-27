@@ -12,6 +12,7 @@
 - `Glitre Energi` - Single max peak.
 - `Lede` - Average of three peaks from different days (hourly).
 - `LNett` - Average of three peaks (hourly).
+- `Mellom` - Average of three peaks from different days (hourly).
 - `Tensio` - Average of three peaks from different days (hourly).
 
 ##### Sweden
@@ -22,12 +23,14 @@
 - `Kristinehamn` - for Nov-Mar, max peak during Mon-Fri 07-17. Other months, single max peak
 - `Linde Energi` - Single max peak
 - `Malung-Sälen` - Average of five peaks from different days. Peaks are calc between 07-19. Other hours are free-charge.
+- `Mälarenergi` - Average of three peaks (hourly).
 - `Nacka (Normal tariffe)` - Average of three peaks (hourly).
 - `Bjärke Energi` -  Single max peak, except between 22-06
 - `Partille` - Single max peak
 - `Sala (SHE ab-customer)` - Average of three peaks, that do occur Mon-Fri, between 07-19. Other hours are non-observed.
 - `Skövde` - Single max peak. Observed Nov-Mar, Mon-Fri between 06-22. Other hours are non-observed. 
 - `Sollentuna` - Average of three hours, workdays between 7-19.
-- `Other, just want to test` - Single monthly peak hour is what is being avoided by the algorithm
+- `Telge Energi` - Single max peak, Nov-Mar 07-20 on weekdays. Other hours are non-observed.
+- `Other, just want to test` - Single max peak
 
 *If you miss your city/company/country, please add a feature-request*
