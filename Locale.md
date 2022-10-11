@@ -7,6 +7,7 @@
 ##### Norway
 
 - `Agder Energi` - Average of three peaks from different days (hourly).
+- `Asker Nett` - Average of three peaks from different days (hourly).
 - `BKK` - Average of three peaks from different days (hourly).
 - `Elvia` - Average of three peaks from different days (hourly).
 - `Glitre Energi` - Single max peak.
