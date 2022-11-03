@@ -32,6 +32,10 @@
 - `Skövde` - Single max peak. Observed Nov-Mar, Mon-Fri between 06-22. Other hours are non-observed. 
 - `Sollentuna` - Average of three hours, workdays between 7-19.
 - `Telge Energi` - Single max peak, Nov-Mar 07-20 on weekdays. Other hours are non-observed.
+
+##### Misc
+
 - `Other, just want to test` - Single max peak
+- `No peak shaving needed` - Will not adhere to peak-shaving at all. _(if you want to use the pricing features of peaqev but don't live in an area with peak-shaving)_
 
 *If you miss your city/company/country, please add a feature-request*
