@@ -1,7 +1,3 @@
-### General usage:
-- To start and stop, I suggest you create automations that call the services `peaqev.enable` and `peaqev.disable`. 
-- Make sure to not exclude the created sensors from your recorder, as this would conflict with the monthly peaks.
-
 Example of basic automations to enable/disable the charging. Your states here may differ from the example which is a Chargeamps Halo:
 ```yaml
 - id: '111111'
