@@ -26,7 +26,7 @@ Example of basic automations to enable/disable the charging. Your states here ma
 
 
 
-
+Frontend-button to override the nonhours right now (can be handy at times)
 ```yaml
 show_name: true
 show_icon: true
