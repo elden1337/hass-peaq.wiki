@@ -25,6 +25,11 @@ The reason for this is that if you already have a higher charged peak for the mo
  2. Do you have the correct Nordpool-integration installed? Peaqev only accepts [this one](https://github.com/custom-components/nordpool).
  3. Check the logs
 
+### What does actually max and min-prices do?
+_applies to those with smart-price active_
+The prices are secondary thresholds for the charger to know when to always stop (> max-price) or always let you charge (< min-price).
+The hours calculated for charging will always be done from Nordpool's fluctuations, hence not all hours below max-price are equal to charging-hours.
+
 ### What does the switch do?
 - The `switch.peaqev_charger_enabled` is just a power-switch to tell Home Assistant wheter Peaqev is operational or not. There could be occasions where you do not want peaqev to start/stop your charger, for instance if you are not home. 
 With the switch and other HA-logic you could easily set up automations to turn off peaqev when you are away to avoid others charging.
