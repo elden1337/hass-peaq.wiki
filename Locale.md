@@ -18,8 +18,10 @@
 
 ##### Sweden
 
+- `Ellevio` - Average of three peaks from different days (hourly).
 - `Falbygdens Energi` - Single max peak
 - `Gothenburg` - Average of three peaks from different days (hourly).
+- `JBF (Jukkasjärvi)`- Average of three peaks (hourly), Mon-Fri 06-22, November - March.
 - `Karlstad` - Single max peak
 - `Kristinehamn` - for Nov-Mar, max peak during Mon-Fri 07-17. Other months, single max peak
 - `Linde Energi` - Single max peak
