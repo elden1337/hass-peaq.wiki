@@ -3,11 +3,11 @@ If set, the scheduler will create a plan for charging at the very lowest hours a
 Schedule is created through service-call:
 
 ```yaml
-service: peaqev.scheduler_set
-data: {
-  charge_amount: 9
-  departure_time: '22-07-08 12:00'
-}
+action: peaqev.scheduler_set
+data:
+  charge_amount: 7.2
+  departure_time: 2022-06-02 07:00
+  schedule_starttime: 2022-06-01 18:00 #OPTIONAL
 ```
 _the datetime inputs must be the format provided here. IE yy-mm-dd hh:mm_
 You may add a parameter for `schedule_starttime` should you wish to pre-set a future schedule. If you do not provide this parameter, the starttime is at the time of the service-call. Your departure-time must of course be _after_ the start-time.
